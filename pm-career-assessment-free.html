@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Career Assessment - Free | Make it Real</title>
+    <meta name="description" content="Discover your next career move in project management with this personalized assessment from Heidi Kelly-Gibson.">
+    
+    <style>
+        :root {
+            --primary-gold: #996d00;
+            --primary-black: #000000;
+            --light-bg: #f5f5f5;
+            --white: #ffffff;
+            --text-dark: #000000;
+            --text-light: #666666;
+            --border: #cccccc;
+            --success: #996d00;
+            --focus-outline: #996d00;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, var(--light-bg) 0%, var(--white) 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(26, 58, 82, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        
+        .brand-tag {
+            margin-top: 15px;
+            font-size: 0.95rem;
+            opacity: 0.8;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .intro-section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: var(--light-bg);
+            border-left: 4px solid var(--primary-gold);
+            border-radius: 8px;
+        }
+        
+        .intro-section h2 {
+            color: var(--primary-black);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .intro-section ul {
+            margin-left: 25px;
+            margin-top: 15px;
+        }
+        
+        .intro-section li {
+            margin-bottom: 8px;
+        }
+        
+        .question-container {
+            margin-bottom: 35px;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .question-label {
+            display: block;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--primary-black);
+            margin-bottom: 12px;
+        }
+        
+        .question-number {
+            color: var(--primary-gold);
+            margin-right: 8px;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--focus-outline);
+            box-shadow: 0 0 0 3px rgba(74, 157, 156, 0.15);
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 10px;
+        }
+        
+        .radio-option,
+        .checkbox-option {
+            display: flex;
+            align-items: flex-start;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .radio-option:hover,
+        .checkbox-option:hover {
+            border-color: var(--primary-gold);
+            background: rgba(153, 109, 0, 0.05);
+        }
+        
+        .radio-option input[type="radio"],
+        .checkbox-option input[type="checkbox"] {
+            margin-right: 12px;
+            margin-top: 3px;
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+            accent-color: var(--primary-gold);
+        }
+        
+        .radio-option input[type="radio"]:focus,
+        .checkbox-option input[type="checkbox"]:focus {
+            outline: 2px solid var(--focus-outline);
+            outline-offset: 2px;
+        }
+        
+        .radio-option label,
+        .checkbox-option label {
+            cursor: pointer;
+            flex: 1;
+        }
+        
+        .helper-text {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 6px;
+            font-style: italic;
+        }
+        
+        .progress-bar {
+            height: 6px;
+            background: var(--border);
+            border-radius: 3px;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-gold), var(--primary-black));
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            padding: 14px 32px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+        
+        button:focus {
+            outline: 3px solid var(--focus-outline);
+            outline-offset: 2px;
+        }
+        
+        .btn-primary {
+            background: var(--primary-gold);
+            color: var(--white);
+        }
+        
+        .btn-primary:hover:not(:disabled) {
+            background: #7a5600;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(153, 109, 0, 0.3);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary-black);
+            border: 2px solid var(--primary-black);
+        }
+        
+        .btn-secondary:hover:not(:disabled) {
+            background: var(--primary-black);
+            color: var(--white);
+        }
+        
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .report-section {
+            animation: slideIn 0.6s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .report-header {
+            background: linear-gradient(135deg, var(--primary-black), var(--primary-gold));
+            color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .report-header h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .report-card {
+            background: var(--light-bg);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--primary-gold);
+        }
+        
+        .report-card h3 {
+            color: var(--primary-black);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        .report-card p {
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+        
+        .report-card ul {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+        
+        .report-card li {
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+        
+        .cta-box {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .cta-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .cta-box p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        
+        .cta-box ul {
+            text-align: left;
+            max-width: 500px;
+            margin: 20px auto;
+        }
+        
+        .cta-box li {
+            margin-bottom: 10px;
+        }
+        
+        .print-button {
+            background: var(--white);
+            color: var(--primary-black);
+            margin-top: 20px;
+        }
+        
+        .print-button:hover {
+            background: var(--light-bg);
+        }
+        
+        .privacy-notice {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            padding: 20px;
+            background: var(--light-bg);
+            border-radius: 6px;
+            margin-top: 30px;
+        }
+        
+        .privacy-notice strong {
+            color: var(--text-dark);
+        }
+        
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+            
+            .content {
+                padding: 25px 20px;
+            }
+            
+            .button-group {
+                flex-direction: column;
+            }
+            
+            button {
+                width: 100%;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+            
+            button, .cta-box, .privacy-notice {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Project Management Career Assessment</h1>
+            <p>Discover your next strategic career move</p>
+            <div class="brand-tag">by Heidi Kelly-Gibson | Make it Real</div>
+        </header>
+        
+        <div class="content">
+            <!-- Introduction Section -->
+            <div id="intro-section" class="intro-section">
+                <h2>Welcome to Your Career Clarity Journey</h2>
+                <p>Whether you're hitting a plateau, eyeing a promotion, or contemplating a pivot, this assessment will help you understand where you are and where you could go next in your project management career.</p>
+                
+                <p><strong>What you'll get:</strong></p>
+                <ul>
+                    <li>Personalized insights based on your current experience and aspirations</li>
+                    <li>Strategic recommendations for your next career move</li>
+                    <li>Identification of skill gaps and growth opportunities</li>
+                    <li>A roadmap highlighting potential paths forward</li>
+                </ul>
+                
+                <p style="margin-top: 20px;"><strong>Time commitment:</strong> 4-5 minutes</p>
+                
+                <div class="privacy-notice">
+                    <strong>Privacy Notice:</strong> This assessment runs entirely in your browser. No personal information is collected, stored, or transmitted. Your responses are used only to generate your personalized report, which you can save or print for your records.
+                </div>
+            </div>
+            
+            <!-- Assessment Form -->
+            <form id="assessment-form">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+                
+                <!-- Question 1 -->
+                <div class="question-container">
+                    <label class="question-label" for="name">
+                        <span class="question-number">1.</span>What's your first name?
+                    </label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                    <div class="helper-text">We'll use this to personalize your report</div>
+                </div>
+                
+                <!-- Question 2 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">2.</span>How many years of project management experience do you have?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Years of project management experience">
+                        <div class="radio-option">
+                            <input type="radio" id="exp-0-2" name="experience" value="0-2" required>
+                            <label for="exp-0-2">0-2 years (Getting started)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="exp-3-5" name="experience" value="3-5">
+                            <label for="exp-3-5">3-5 years (Building expertise)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="exp-6-10" name="experience" value="6-10">
+                            <label for="exp-6-10">6-10 years (Established professional)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="exp-10plus" name="experience" value="10+">
+                            <label for="exp-10plus">10+ years (Seasoned veteran)</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 3 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">3.</span>What type of projects do you typically manage?
+                    </label>
+                    <div class="checkbox-group" role="group" aria-label="Types of projects managed">
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="proj-it" name="project_types" value="IT/Software">
+                            <label for="proj-it">IT/Software Development</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="proj-transform" name="project_types" value="Transformation">
+                            <label for="proj-transform">Organizational Transformation</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="proj-ops" name="project_types" value="Operations">
+                            <label for="proj-ops">Operations/Process Improvement</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="proj-customer" name="project_types" value="Customer">
+                            <label for="proj-customer">Customer Implementation/Services</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="proj-other" name="project_types" value="Other">
+                            <label for="proj-other">Other</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 4 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">4.</span>What is your primary career goal right now?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Primary career goal">
+                        <div class="radio-option">
+                            <input type="radio" id="goal-senior" name="goal" value="senior" required>
+                            <label for="goal-senior">Move into a senior PM role (Senior PM, Lead PM)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="goal-leadership" name="goal" value="leadership">
+                            <label for="goal-leadership">Transition to leadership (Director, VP, Program Manager)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="goal-specialized" name="goal" value="specialized">
+                            <label for="goal-specialized">Become a specialized expert (PMO, Agile Coach, Scrum Master)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="goal-pivot" name="goal" value="pivot">
+                            <label for="goal-pivot">Pivot to a related field (Product, Operations, Customer Success)</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="goal-explore" name="goal" value="explore">
+                            <label for="goal-explore">I'm exploring options and not sure yet</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 5 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">5.</span>What motivates you most in your work?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Primary work motivation">
+                        <div class="radio-option">
+                            <input type="radio" id="motiv-solve" name="motivation" value="solve" required>
+                            <label for="motiv-solve">Solving complex problems and overcoming challenges</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="motiv-people" name="motivation" value="people">
+                            <label for="motiv-people">Building and developing teams</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="motiv-strategy" name="motivation" value="strategy">
+                            <label for="motiv-strategy">Creating strategy and driving organizational change</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="motiv-delivery" name="motivation" value="delivery">
+                            <label for="motiv-delivery">Delivering results and seeing tangible outcomes</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="motiv-customer" name="motivation" value="customer">
+                            <label for="motiv-customer">Creating value for customers or end users</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 6 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">6.</span>What's your biggest current challenge?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Biggest current challenge">
+                        <div class="radio-option">
+                            <input type="radio" id="chal-stagnant" name="challenge" value="stagnant" required>
+                            <label for="chal-stagnant">I feel stagnant or stuck in my current role</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="chal-skills" name="challenge" value="skills">
+                            <label for="chal-skills">I'm not sure what skills to develop next</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="chal-ready" name="challenge" value="ready">
+                            <label for="chal-ready">I don't know if I'm ready for the next level</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="chal-direction" name="challenge" value="direction">
+                            <label for="chal-direction">I'm unclear about which direction to take</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="chal-value" name="challenge" value="value">
+                            <label for="chal-value">I'm struggling to demonstrate my value/impact</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 7 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">7.</span>Which skills do you feel strongest in? (Select up to 3)
+                    </label>
+                    <div class="checkbox-group" role="group" aria-label="Strongest skills">
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-planning" name="strengths" value="planning">
+                            <label for="skill-planning">Planning & scheduling</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-stakeholder" name="strengths" value="stakeholder">
+                            <label for="skill-stakeholder">Stakeholder management</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-risk" name="strengths" value="risk">
+                            <label for="skill-risk">Risk management</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-agile" name="strengths" value="agile">
+                            <label for="skill-agile">Agile/Scrum methodologies</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-budget" name="strengths" value="budget">
+                            <label for="skill-budget">Budget management</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-team" name="strengths" value="team">
+                            <label for="skill-team">Team leadership</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="skill-comm" name="strengths" value="communication">
+                            <label for="skill-comm">Communication & presentation</label>
+                        </div>
+                    </div>
+                    <div class="helper-text">Select up to 3 of your strongest areas</div>
+                </div>
+                
+                <!-- Question 8 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">8.</span>What's holding you back from your next career move?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Barrier to next career move">
+                        <div class="radio-option">
+                            <input type="radio" id="barrier-experience" name="barrier" value="experience" required>
+                            <label for="barrier-experience">Lack of specific experience or credentials</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="barrier-confidence" name="barrier" value="confidence">
+                            <label for="barrier-confidence">Confidence or imposter syndrome</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="barrier-clarity" name="barrier" value="clarity">
+                            <label for="barrier-clarity">Lack of clarity on what to do next</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="barrier-opportunity" name="barrier" value="opportunity">
+                            <label for="barrier-opportunity">Limited opportunities in my current organization</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="barrier-network" name="barrier" value="network">
+                            <label for="barrier-network">Limited network or visibility</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 9 -->
+                <div class="question-container">
+                    <label class="question-label">
+                        <span class="question-number">9.</span>How do you prefer to develop professionally?
+                    </label>
+                    <div class="radio-group" role="radiogroup" aria-label="Professional development preference">
+                        <div class="radio-option">
+                            <input type="radio" id="dev-doing" name="development" value="doing" required>
+                            <label for="dev-doing">Learning by doing - stretch assignments and new challenges</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="dev-formal" name="development" value="formal">
+                            <label for="dev-formal">Formal training - courses, certifications, workshops</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="dev-mentor" name="development" value="mentor">
+                            <label for="dev-mentor">Mentorship and coaching from experienced leaders</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="dev-peer" name="development" value="peer">
+                            <label for="dev-peer">Peer learning and community engagement</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="dev-self" name="development" value="self">
+                            <label for="dev-self">Self-directed learning - books, articles, podcasts</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Question 10 -->
+                <div class="question-container">
+                    <label class="question-label" for="industry">
+                        <span class="question-number">10.</span>What industry do you work in?
+                    </label>
+                    <select id="industry" name="industry" required aria-required="true">
+                        <option value="">Select your industry</option>
+                        <option value="Technology">Technology/Software</option>
+                        <option value="Financial">Financial Services</option>
+                        <option value="Healthcare">Healthcare</option>
+                        <option value="Manufacturing">Manufacturing</option>
+                        <option value="Consulting">Consulting</option>
+                        <option value="Retail">Retail/E-commerce</option>
+                        <option value="Education">Education</option>
+                        <option value="Government">Government/Public Sector</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <div class="helper-text">This helps us provide industry-relevant recommendations</div>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="btn-primary">Generate My Career Report</button>
+                </div>
+            </form>
+            
+            <!-- Report Section (Hidden Initially) -->
+            <div id="report-section" class="report-section hidden">
+                <div class="report-header">
+                    <h2>Your Personalized Career Insights</h2>
+                    <p id="report-name"></p>
+                </div>
+                
+                <div id="report-content"></div>
+                
+                <div class="cta-box">
+                    <h3>Ready to Go Deeper?</h3>
+                    <p>This free assessment gives you a starting point, but there's so much more to explore.</p>
+                    
+                    <p><strong>The Comprehensive Career Strategy Report includes:</strong></p>
+                    <ul>
+                        <li>Detailed competency gap analysis with specific action steps</li>
+                        <li>Personalized 6-12 month development roadmap</li>
+                        <li>Industry-specific insights and salary benchmarking</li>
+                        <li>Resume and LinkedIn optimization recommendations</li>
+                        <li>Interview preparation strategies for your target roles</li>
+                        <li>20+ additional strategic questions for precision insights</li>
+                    </ul>
+                    
+                    <p style="margin-top: 25px;"><strong>Or, work with Heidi directly:</strong></p>
+                    <p>Book a 1:1 career strategy session to create a customized plan, work through challenges, and accelerate your trajectory.</p>
+                    
+                    <a href="https://heidi-kelly-gibson.com/contact" style="display: inline-block; margin-top: 20px; padding: 14px 32px; background: var(--accent-teal); color: var(--white); text-decoration: none; border-radius: 6px; font-weight: 600;">Get in Touch</a>
+                    
+                    <button type="button" class="print-button" onclick="window.print()">Print This Report</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Progress tracking
+        const form = document.getElementById('assessment-form');
+        const progressBar = document.getElementById('progress');
+        const totalQuestions = 10;
+        
+        // Update progress bar as user fills out form
+        function updateProgress() {
+            const inputs = form.querySelectorAll('input[required], select[required]');
+            let completed = 0;
+            
+            inputs.forEach(input => {
+                if (input.type === 'radio') {
+                    if (form.querySelector(`input[name="${input.name}"]:checked`)) {
+                        completed++;
+                    }
+                } else if (input.value.trim() !== '') {
+                    completed++;
+                }
+            });
+            
+            const uniqueCompleted = new Set();
+            inputs.forEach(input => {
+                if (input.type === 'radio') {
+                    if (form.querySelector(`input[name="${input.name}"]:checked`)) {
+                        uniqueCompleted.add(input.name);
+                    }
+                } else if (input.value.trim() !== '') {
+                    uniqueCompleted.add(input.name || input.id);
+                }
+            });
+            
+            const progress = (uniqueCompleted.size / totalQuestions) * 100;
+            progressBar.style.width = progress + '%';
+        }
+        
+        form.addEventListener('change', updateProgress);
+        form.addEventListener('input', updateProgress);
+        
+        // Form submission and report generation
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(form);
+            const data = {
+                name: formData.get('name'),
+                experience: formData.get('experience'),
+                projectTypes: formData.getAll('project_types'),
+                goal: formData.get('goal'),
+                motivation: formData.get('motivation'),
+                challenge: formData.get('challenge'),
+                strengths: formData.getAll('strengths'),
+                barrier: formData.get('barrier'),
+                development: formData.get('development'),
+                industry: formData.get('industry')
+            };
+            
+            // Generate report
+            const report = generateReport(data);
+            
+            // Display report
+            document.getElementById('report-name').textContent = `Prepared for: ${data.name}`;
+            document.getElementById('report-content').innerHTML = report;
+            
+            // Show report, hide form
+            document.getElementById('intro-section').classList.add('hidden');
+            form.classList.add('hidden');
+            document.getElementById('report-section').classList.remove('hidden');
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Report generation logic
+        function generateReport(data) {
+            let html = '';
+            
+            // Career Stage Assessment
+            html += '<div class="report-card">';
+            html += '<h3>Your Career Stage</h3>';
+            html += getCareerStageInsight(data.experience);
+            html += '</div>';
+            
+            // Strategic Direction
+            html += '<div class="report-card">';
+            html += '<h3>Your Strategic Direction</h3>';
+            html += getStrategicDirection(data.goal, data.motivation);
+            html += '</div>';
+            
+            // Immediate Next Steps
+            html += '<div class="report-card">';
+            html += '<h3>Immediate Next Steps</h3>';
+            html += getNextSteps(data.challenge, data.barrier, data.goal);
+            html += '</div>';
+            
+            // Skill Development Focus
+            html += '<div class="report-card">';
+            html += '<h3>Skill Development Priorities</h3>';
+            html += getSkillDevelopment(data.strengths, data.goal, data.experience);
+            html += '</div>';
+            
+            // Industry-Specific Insight
+            html += '<div class="report-card">';
+            html += '<h3>Industry Context</h3>';
+            html += getIndustryInsight(data.industry, data.goal);
+            html += '</div>';
+            
+            return html;
+        }
+        
+        function getCareerStageInsight(experience) {
+            const insights = {
+                '0-2': '<p>You\'re in the foundation-building stage of your PM career. This is the time to absorb everything, build your technical toolkit, and establish credibility through consistent delivery. Your focus should be on mastering the fundamentals and proving you can own projects end-to-end.</p><p><strong>What makes you promotable:</strong> Demonstrating ownership beyond your role description, proactively solving problems before they escalate, and building strong relationships with stakeholders.</p>',
+                
+                '3-5': '<p>You\'re in the critical growth zone. You\'ve proven you can manage projects - now it\'s about scaling your impact and demonstrating strategic thinking. This is when many PMs either accelerate into leadership or plateau. The key differentiator is moving from task execution to influencing outcomes.</p><p><strong>Watch out for:</strong> Getting too comfortable in your current role. This is the stage where intentional career planning matters most.</p>',
+                
+                '6-10': '<p>You\'re an established professional with significant expertise. At this stage, your value comes from your ability to handle complexity, mentor others, and drive strategic initiatives. You should be thinking about how you multiply your impact through others and systems, not just through your own execution.</p><p><strong>Your leverage point:</strong> Your experience is valuable, but only if you can articulate and demonstrate how it creates strategic value for the organization.</p>',
+                
+                '10+': '<p>You\'re a seasoned veteran with deep expertise. The question now is: are you using that experience strategically? Veterans often have two paths - continue as high-level individual contributors or pivot into executive leadership. Both are valuable, but they require different skill sets and intentional positioning.</p><p><strong>The reality check:</strong> Years of experience matter less than demonstrated impact and adaptability. Make sure you\'re not relying on tenure alone.</p>'
+            };
+            
+            return insights[experience] || insights['0-2'];
+        }
+        
+        function getStrategicDirection(goal, motivation) {
+            const directions = {
+                'senior': '<p>Moving into a senior PM role means you need to demonstrate not just execution excellence, but strategic influence. Senior PMs are expected to shape direction, not just follow it. Focus on building visibility for your strategic thinking and your ability to drive complex initiatives independently.</p><p><strong>Key differentiator:</strong> Senior PMs don\'t wait for direction - they create it. Start proposing solutions to organizational challenges, even if they\'re outside your current scope.</p>',
+                
+                'leadership': '<p>The transition to leadership is less about your PM skills and more about your ability to develop others, set strategic direction, and influence across the organization. You need to shift from being the best executor to being the best multiplier of others\' execution.</p><p><strong>Start now:</strong> Seek opportunities to mentor junior PMs, lead cross-functional initiatives, and contribute to organizational strategy discussions. Leadership credibility is built over time.</p>',
+                
+                'specialized': '<p>Becoming a recognized expert requires deep specialization plus the ability to teach and evangelize your expertise. You need to build a reputation beyond your organization through thought leadership, community involvement, and visible expertise.</p><p><strong>The path forward:</strong> Start publishing insights, speaking at meetups or conferences, and building a portfolio of specialized work that demonstrates your unique value.</p>',
+                
+                'pivot': '<p>Pivoting to a related field leverages your PM foundation while opening new opportunities. The key is identifying transferable skills and positioning yourself as bringing unique value from your PM background, not as someone starting over.</p><p><strong>Smart positioning:</strong> You\'re not leaving PM behind - you\'re applying PM thinking to a new domain. Frame it as expansion, not abandonment.</p>',
+                
+                'explore': '<p>Not knowing your exact direction is actually okay - as long as you\'re actively exploring, not passively waiting. Use this time to expose yourself to different types of work, leaders, and opportunities. Pay attention to what energizes you versus what drains you.</p><p><strong>Action step:</strong> Schedule informational interviews with people in roles you find interesting. Real conversations beat speculation every time.</p>'
+            };
+            
+            let html = directions[goal] || directions['explore'];
+            
+            // Add motivation-based insight
+            const motivationInsights = {
+                'solve': ' Your drive to solve complex problems suggests you\'d thrive in roles with high ambiguity and strategic challenges.',
+                'people': ' Your focus on people development points toward leadership or coaching-oriented roles where you can multiply impact through others.',
+                'strategy': ' Your strategic orientation suggests you should be seeking roles with greater organizational influence and decision-making authority.',
+                'delivery': ' Your results orientation makes you valuable in high-stakes delivery roles, but consider how to leverage this to create strategic value.',
+                'customer': ' Your customer focus is increasingly valuable. Consider roles that blend PM expertise with customer strategy or customer success leadership.'
+            };
+            
+            html += '<p><strong>Based on what motivates you:</strong>' + (motivationInsights[motivation] || '') + '</p>';
+            
+            return html;
+        }
+        
+        function getNextSteps(challenge, barrier, goal) {
+            let html = '<p>Here are your immediate action items:</p><ul>';
+            
+            // Challenge-based actions
+            const challengeActions = {
+                'stagnant': '<li><strong>Create visibility:</strong> Document a significant win or impact you\'ve had and share it with your manager and key stakeholders. Stagnation often comes from lack of visibility, not lack of value.</li>',
+                'skills': '<li><strong>Reverse engineer your target role:</strong> Find 3 people in the role you want and analyze their LinkedIn profiles. What skills, certifications, or experiences do they have in common? That\'s your roadmap.</li>',
+                'ready': '<li><strong>Test the waters:</strong> Volunteer for a stretch assignment or project that gives you exposure to next-level work. Nothing builds confidence like evidence of capability.</li>',
+                'direction': '<li><strong>Conduct career interviews:</strong> Talk to 5 people in different PM-adjacent roles about what they do daily. Clarity comes from exposure, not contemplation.</li>',
+                'value': '<li><strong>Quantify your impact:</strong> Spend time this week documenting your projects in terms of business outcomes (revenue, cost savings, efficiency gains, customer satisfaction). You create more value than you realize.</li>'
+            };
+            
+            html += challengeActions[challenge] || '';
+            
+            // Barrier-based actions
+            const barrierActions = {
+                'experience': '<li><strong>Get the experience now:</strong> You don\'t need a new title to gain new experience. Propose a pilot project or initiative that gives you the experience you\'re missing.</li>',
+                'confidence': '<li><strong>Build evidence:</strong> Keep a "wins journal" where you document every success, positive feedback, or problem solved. Review it monthly. Imposter syndrome fades when confronted with evidence.</li>',
+                'clarity': '<li><strong>Create a decision matrix:</strong> List potential paths and rate them on criteria that matter to you (growth, compensation, work-life balance, interest). Sometimes clarity comes from structured comparison.</li>',
+                'opportunity': '<li><strong>Expand your aperture:</strong> If your current org has limited opportunities, start building your external network now. Opportunity often exists outside our current field of vision.</li>',
+                'network': '<li><strong>Strategic networking:</strong> Identify 10 people who could be valuable connections and reach out with specific, valuable questions (not generic "let\'s connect"). Build relationships through value exchange.</li>'
+            };
+            
+            html += barrierActions[barrier] || '';
+            
+            // Goal-specific action
+            html += '<li><strong>Within 2 weeks:</strong> Schedule a career conversation with your manager about your aspirations. Don\'t wait for them to guess what you want.</li>';
+            
+            html += '</ul>';
+            
+            return html;
+        }
+        
+        function getSkillDevelopment(strengths, goal, experience) {
+            let html = '<p>Based on your goal and current strengths, here\'s where to focus your development energy:</p>';
+            
+            const skillGaps = {
+                'senior': ['Executive communication', 'Strategic thinking', 'Influencing without authority', 'Portfolio management'],
+                'leadership': ['People development', 'Strategic planning', 'Executive presence', 'Organizational politics'],
+                'specialized': ['Deep technical expertise', 'Thought leadership', 'Teaching/mentoring', 'Community building'],
+                'pivot': ['Domain knowledge in target field', 'Networking in new space', 'Transferable skill articulation'],
+                'explore': ['Self-awareness', 'Career design thinking', 'Informational interviewing', 'Skill inventory']
+            };
+            
+            const focusSkills = skillGaps[goal] || skillGaps['explore'];
+            
+            html += '<p><strong>Priority development areas for your goal:</strong></p><ul>';
+            focusSkills.forEach(skill => {
+                html += `<li>${skill}</li>`;
+            });
+            html += '</ul>';
+            
+            html += '<p><strong>Leverage your strengths:</strong> ';
+            if (strengths.length > 0) {
+                html += `Your strength in ${strengths.slice(0, 2).join(' and ')} is valuable. Look for opportunities to demonstrate this at a higher level or teach others.`;
+            } else {
+                html += 'Identify the skills where you\'re naturally strong and find ways to demonstrate them at the next level.';
+            }
+            html += '</p>';
+            
+            return html;
+        }
+        
+        function getIndustryInsight(industry, goal) {
+            const insights = {
+                'Technology': '<p>Tech moves fast, and PM roles are evolving rapidly. Product management and technical program management are distinct paths - make sure you know which direction you\'re heading. AI and automation are changing what PMs need to know.</p>',
+                'Financial': '<p>Financial services values compliance, risk management, and regulatory knowledge alongside traditional PM skills. Building expertise in fintech, digital transformation, or regulatory projects can be valuable differentiators.</p>',
+                'Healthcare': '<p>Healthcare PM roles require patience with regulatory processes and deep stakeholder management skills. Clinical workflow understanding and HIPAA compliance knowledge are often essential for advancement.</p>',
+                'Manufacturing': '<p>Manufacturing PMs who understand lean principles, supply chain dynamics, and operational efficiency have significant value. Digital transformation and Industry 4.0 initiatives are creating new opportunities.</p>',
+                'Consulting': '<p>Consulting rewards visible expertise and client impact. Building a track record of successful client engagements and developing industry expertise can accelerate advancement.</p>',
+                'Retail': '<p>Retail PM roles increasingly blend traditional project management with customer experience, digital commerce, and omnichannel strategy. Understanding both operations and customer behavior is valuable.</p>',
+                'Education': '<p>Education sector values mission alignment and stakeholder management across diverse groups. Understanding educational technology and learning outcomes can differentiate your profile.</p>',
+                'Government': '<p>Public sector PM roles value policy knowledge, procurement processes, and public accountability. Building expertise in government-specific methodologies (like FEVS) can be beneficial.</p>',
+                'Other': '<p>Industry context matters for career progression. Understanding your industry\'s unique challenges, regulatory environment, and competitive dynamics helps you create strategic value beyond generic PM skills.</p>'
+            };
+            
+            return insights[industry] || insights['Other'];
+        }
+    </script>
+</body>
+</html>
